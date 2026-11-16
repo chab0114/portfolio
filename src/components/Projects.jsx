@@ -1,3 +1,4 @@
+import { Link } from 'react-router'
 import { projects } from '../data/projects'
 
 // Projects section
@@ -34,6 +35,12 @@ export default function Projects() {
                 </li>
               ))}
             </ul>
+          )}
+
+          {project.slug && (
+            <Link to={`/projects/${project.slug}`} className='underline'>
+              View details
+            </Link>
           )}
         </article>
       ))}

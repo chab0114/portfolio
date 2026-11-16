@@ -19,7 +19,7 @@ export default function ProjectDetail() {
     return (
         <main>
             <p>
-                <Link to="/">Back to home</Link>
+                <Link to="/" className="underline">Back to home</Link>
             </p>
     
             <h1>{project.title}</h1>
