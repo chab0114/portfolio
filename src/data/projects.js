@@ -72,4 +72,29 @@ export const projects = [
     stack: ['React Native', 'Expo', 'Context API'],
     links: [],
   },
+
+    {
+    id: 'dev-licious',
+    type: 'website',
+    title: 'Dev-licious: Recipe Website',
+    summary:
+      'Multi-page recipe website with filters, pagination, a recipe detail page, a blog and a newsletter signup.',
+    highlights: [
+      'Loads recipes from the DummyJSON API, with meal-type filters, sorting and pagination.',
+      'Built as a multi-page site with shared header and footer across pages.',
+      'Newsletter signup form handled by Formspree.',
+    ],
+    stack: ['HTML', 'CSS', 'JavaScript'],
+    links: [
+      {
+        label: 'Live site',
+        url: 'https://chab0114.github.io/portfolio-recipe-website/',
+      },
+      {
+        label: 'GitHub',
+        url: 'https://github.com/chab0114/portfolio-recipe-website',
+      },
+    ],
+  },
+
 ]
