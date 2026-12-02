@@ -11,6 +11,9 @@ export const experience = [
       "A mobile-first web app with an interactive map, landmark-based directions, QR code entry points and NaviLens support, built around WCAG accessibility guidelines.",
     result:
       "Delivered ahead of schedule, with an automated survey and PDF reporting system. The gallery's director responded positively, and the gallery will decide if and when to run it.",
+        video: "/videos/oag-demo.mp4",
+    videoDescription:
+      "Screen recording of a walkthrough of the app: the phone screen shows each tap as the visitor finds their way through the gallery.",
     title: "Full-Stack Developer (contract)",
     company: "Ottawa Art Gallery",
     location: "Ottawa",

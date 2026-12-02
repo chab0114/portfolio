@@ -84,15 +84,19 @@ export default function ExperienceDetail() {
           <h2 className="mt-12 font-mono text-sm uppercase tracking-widest text-muted">
             Demo video
           </h2>
-          <div className="mt-3 aspect-video w-full border border-line">
-            <iframe
-              src={job.video}
-              title={`Demo video: ${job.company}`}
-              className="h-full w-full"
-              allow="encrypted-media; picture-in-picture"
-              allowFullScreen
-            />
-          </div>
+          <video
+            className="mt-3 w-full border border-line bg-panel"
+            src={job.video}
+            controls
+            playsInline
+            preload="metadata"
+            aria-describedby="video-description"
+          />
+          {job.videoDescription && (
+            <p id="video-description" className="mt-2 text-sm text-muted">
+              {job.videoDescription}
+            </p>
+          )}
         </>
       )}
 
