@@ -2,16 +2,17 @@
 
 export const projects = [
   
-    {
+  {
     id: 'oag-pwa',
     type: 'case-study',
-    title: 'Ottawa Art Gallery: Accessible QR Code PWA',
+    title: 'Ottawa Art Gallery: Accessible Wayfinding App',
     summary:
-      'Accessible Progressive Web App for gallery visitors, with NaviLens integration for WCAG compliance.',
+      'Accessible, mobile-first wayfinding web app built for the Ottawa Art Gallery, with an interactive map, landmark-based navigation and NaviLens integration.',
     highlights: [
-      'Built an automated demographic survey and PDF reporting system that removed a $3,500/year third-party subscription.',
-      'Presented several QR code strategies to stakeholders and pivoted scope twice based on feedback.',
-      'Delivered with a 9-person Agile team using Git workflows and CI/CD.',
+      'Interactive map with landmark-based navigation, reached by scanning QR codes in the gallery.',
+      'Automated demographic survey and PDF reporting, designed to replace a third-party subscription of about $3,500/year.',
+      'Presented several QR code strategies to stakeholders and adapted the scope twice based on feedback.',
+      'Delivered ahead of schedule with a 9-person Agile team. The gallery decides if and when to run it, and the director responded positively.',
     ],
     stack: ['React', 'Node.js', 'PostgreSQL', 'NaviLens'],
     links: [],

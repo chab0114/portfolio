@@ -3,15 +3,23 @@
 export const experience = [
   {
     slug: "oag",
+    overview:
+      "The Ottawa Art Gallery's layout is hard to read for visitors. Our team built an accessible web app that guides people through the building with an interactive map and landmark-based directions, reached by scanning QR codes.",
+    problem:
+      "The gallery's layout is complex, and visitors mostly rely on visual landmarks to find their way.",
+    built:
+      "A mobile-first web app with an interactive map, landmark-based directions, QR code entry points and NaviLens support, built around WCAG accessibility guidelines.",
+    result:
+      "Delivered ahead of schedule, with an automated survey and PDF reporting system. The gallery's director responded positively, and the gallery will decide if and when to run it.",
     title: "Full-Stack Developer (contract)",
     company: "Ottawa Art Gallery",
     location: "Ottawa",
     dates: "January 2026 – April 2026",
     bullets: [
-      "Solved an accessibility and wayfinding problem for gallery visitors by architecting a responsive, mobile-first Progressive Web App in React and Node.js, built around WCAG-compliant, accessible interface design and NaviLens integration.",
-      "Automated demographic surveying and PDF reporting in Node.js, eliminating $3,500/year in third-party subscription costs.",
+      "Architected a responsive, mobile-first Progressive Web App in React and Node.js to address an accessibility and wayfinding problem for gallery visitors, built around WCAG-compliant interface design and NaviLens integration.",
+      "Automated demographic surveying and PDF reporting in Node.js, designed to replace a third-party subscription the gallery reported paying about $3,500/year for.",
       "Resolved shifting stakeholder requirements by presenting multiple QR code implementation strategies and successfully adapting project scope twice based on client feedback and accessibility constraints.",
-      "Delivered a production-ready application ahead of schedule within a 9-person Agile team, using Git workflows and CI/CD pipelines, and participating in collaborative code and design reviews.",
+      "Delivered the working application to the gallery ahead of schedule within a 9-person Agile team, using Git workflows and CI/CD pipelines, and received positive feedback from the gallery's director.",
     ],
   },
   {
