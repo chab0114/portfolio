@@ -2,35 +2,63 @@
 
 export const projects = [
   
-  {
+    {
+    slug: 'oag-pwa',
     id: 'oag-pwa',
     type: 'case-study',
     title: 'Ottawa Art Gallery: Accessible Wayfinding App',
     summary:
       'Accessible, mobile-first wayfinding web app built for the Ottawa Art Gallery, with an interactive map, landmark-based navigation and NaviLens integration.',
+    image: '/images/oag-card.jpg',
+    imageAlt:
+      'The Explore OAG wayfinding app on a phone, showing a floor map of the Ottawa Art Gallery, next to the gallery building at dusk.',
+    overview:
+      "The Ottawa Art Gallery's layout is hard to read for visitors. Our team built an accessible web app that guides people through the building with an interactive map and landmark-based directions, reached by scanning QR codes.",
+    problem:
+      "The gallery's layout is complex, and visitors mostly rely on visual landmarks to find their way.",
+    built:
+      'A mobile-first web app with an interactive map, landmark-based directions, QR code entry points and NaviLens support, built around WCAG accessibility guidelines.',
+    result:
+      "Delivered ahead of schedule, with an automated survey and PDF reporting system. The gallery's director responded positively, and the gallery will decide if and when to run it.",
+    video: '/videos/oag-demo.mp4',
+    videoDescription:
+      'Screen recording of a walkthrough of the app: the phone screen shows each tap as the visitor finds their way through the gallery.',
     highlights: [
       'Interactive map with landmark-based navigation, reached by scanning QR codes in the gallery.',
       'Automated demographic survey and PDF reporting, designed to replace a third-party subscription of about $3,500/year.',
       'Presented several QR code strategies to stakeholders and adapted the scope twice based on feedback.',
       'Delivered ahead of schedule with a 9-person Agile team. The gallery decides if and when to run it, and the director responded positively.',
     ],
-    stack: ['React', 'Node.js', 'PostgreSQL', 'NaviLens'],
+    stack: ['React', 'Node.js', 'PostgreSQL', 'NaviLens', 'Figma'],
     links: [],
   },
-  
   {
-    id: 'lgt-booking',
+    slug: 'lgt-support',
+    id: 'lgt-support',
     type: 'case-study',
     title: "Let's Get Together: Tech Support Booking",
     summary:
-      'Frontend for a nonprofit booking system that helps seniors, students and job seekers get tech support.',
+      'Frontend for the tech support booking platform of a nonprofit that helps seniors, students and job seekers.',
+    overview:
+      "Let's Get Together is a nonprofit that helps seniors, students and job seekers with technology. Our team of three built the frontend of its tech support booking platform: an accessible, responsive interface where people book help using a calendar and a validated form.",
+    problem:
+      'Seniors, students and job seekers face barriers to getting tech support and tech education.',
+    built:
+      'An accessible, responsive React frontend with calendar scheduling and form validation, plus integration documentation for the Google Calendar API.',
+    result:
+      "Features delivered on schedule, and the support section is live on the organization's website.",
     highlights: [
-      'Built an accessible interface with calendar scheduling and form validation.',
-      'Created responsive components that work across devices.',
-      'Coordinated a team of 3 and wrote integration docs for Google Calendar API.',
+      'Accessible interface with calendar scheduling and form validation.',
+      'Responsive components that work across devices.',
+      'Built the frontend, coordinated the team and wrote the Google Calendar API integration docs.',
     ],
-    stack: ['React'],
-    links: [],
+    stack: ['React', 'Figma'],
+    links: [
+      {
+        label: 'Live site',
+        url: 'https://tech4all.letsgettogether.ca/support',
+      },
+    ],
   },
   {
     slug: 'crapr',
