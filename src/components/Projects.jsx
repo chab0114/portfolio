@@ -11,7 +11,15 @@ export default function Projects() {
         <article
           key={project.id}
           className="mt-8 border border-line bg-panel p-5"
-        >
+        > 
+          {project.image && (
+              <img
+                src={project.image}
+                alt={project.imageAlt}
+                loading="lazy"
+                className="mb-5 aspect-video w-full border border-line object-cover"
+              />
+          )}
           <h3 className="text-xl font-semibold">{project.title}</h3>
           <p className="mt-2 text-muted">{project.summary}</p>
 

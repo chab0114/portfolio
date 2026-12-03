@@ -43,7 +43,7 @@ export const site = {
     },
     {
       group: 'Tools',
-      items: ['Git', 'GitHub', 'MongoDB', 'MySQL', 'Redis', 'Vercel'],
+      items: ['Git', 'GitHub', 'MongoDB', 'MySQL', 'Redis', 'Vercel', 'Figma'],
     },
   ],
 }
